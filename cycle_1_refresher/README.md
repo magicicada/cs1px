@@ -9,6 +9,7 @@ Files for this cycle:
 - `cycle_1_lecture_2027.ipynb`: lecture notes, with gaps we'll fill in together in lecture
 - `cycle_1_lecture_2027_code_completed.ipynb`: the same notes with the code filled in
 - `lab_exercises_cycle_1_2027.ipynb`: this cycle's lab
+- PDF versions of the completed notes and the lab, if you'd like to read or print them
 - `sampleJourneys.csv` and `poturnip.csv`: data files for the lecture and the lab - keep them in the same folder as the notebooks
 
 Todo this cycle:

@@ -10,7 +10,9 @@ I will plan to include all the notebooks I use in teaching my half of the course
 - **Cycle 4 – sorting** (`cycle_4_sorting/`)
 - **Review week**
 
-Each cycle has lecture notes and lab exercises as Jupyter notebooks.
+Each cycle has lecture notes and lab exercises as Jupyter notebooks, with PDF versions alongside for reading or printing.
+
+(For me: after editing a notebook, remake its PDF with `python tools/make_pdfs.py cycle_3` - or with no argument to remake them all. Titles and the list of notebooks are at the top of the script.)
 
 The course overview is in `documents/about_this_course.md`.
 
