@@ -36,8 +36,8 @@ Your tutorial groups will give you a chance to discuss your work on your weekly 
 Most weeks we will have short online quizzes to assess your knowledge of the previous cycle's material.  These will be run on Moodle, and will be available for a week.
 
 
-### Assessed assignment:
-You will work on an assessed assignment that is kind of like a small project.  This will be a piece of code that you should write and document yourself, and that you will hand in for grading.  Details will follow closer to the time. 
+### Lab exam:
+We will have a lab exam in the middle of the semester, where you will write code during a lab session.  It will be on the kind of things you practise in the weekly labs, so working through the labs is the best way to prepare.  Details will follow closer to the time.
 
 ### End-of-course Exam:
 We will have an end-of-course exam in the spring.  We will provide a revision checklist and an outline of the sorts of questions you should expect nearer the time.  
